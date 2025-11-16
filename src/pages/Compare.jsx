@@ -6,8 +6,8 @@ import Layout from "../components/Layout";
 const BASE_URL = import.meta.env.VITE_API_URL;
 
 // FIXED BRANDS (static comparison IDs)
-const BRAND_A = "6918b66d4da7bc518517b486"; // Apple
-const BRAND_B = "6918b5fd4da7bc518517b3ba"; // Micromax
+const BRAND_A = "6918a766bc77ec8af0eb072f"; // Apple
+const BRAND_B = "69195a8b03561f43c3a7b026"; // Micromax
 
 function Compare() {
   const [data, setData] = useState(null);
