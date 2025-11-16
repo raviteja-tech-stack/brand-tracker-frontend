@@ -1,16 +1,52 @@
-# React + Vite
+# BrandPulse – Frontend  
+Live Demo: https://brand-tracker-frontend-xi.vercel.app/
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview  
+BrandPulse is a real-time Brand Mention & Reputation Tracker.  
+This frontend is built using Vite + React + Tailwind and connected to the backend APIs deployed on Render.
 
-Currently, two official plugins are available:
+## Features  
+- Brand selection & dashboard navigation  
+- Real-time sentiment analysis (Positive / Neutral / Negative)  
+- Topic distribution visualized using charts  
+- Mentions trend line chart  
+- Spike detection alert banner  
+- AI-generated insights card  
+- Auto-refresh every 30 seconds in Live Mode  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack  
+- React + Vite  
+- Tailwind CSS  
+- Recharts (Charts)  
+- Axios  
+- Vercel (Deployment)
 
-## React Compiler
+## Run Frontend Locally  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Clone repo  
+```bash
+git clone https://github.com/raviteja-tech-stack/brand-tracker-frontend.git
+cd brand-tracker-frontend
+```
 
-## Expanding the ESLint configuration
+### 2. Install dependencies  
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 3. Create `.env` file  
+Create a file named `.env` in the root folder and add:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+### 4. Start the development server  
+```bash
+npm run dev
+```
+
+### 5. Build for Production  
+```bash
+npm run build
+```
